@@ -120,12 +120,13 @@ end
 --[[ Linear blend of two Motor6D poses ({ [jointName] = CFrame }); missing joints use identity. ]]
 function AnimKit.lerpPose(a: { [string]: CFrame }, b: { [string]: CFrame }, u: number): { [string]: CFrame }
 	local out = {}
+	local identity = CFrame.new()
 	for name, cf in a do
-		out[name] = cf:Lerp(b[name] or CFrame.identity, u)
+		out[name] = cf:Lerp(b[name] or identity, u)
 	end
 	for name, cf in b do
 		if out[name] == nil then
-			out[name] = CFrame.identity:Lerp(cf, u)
+			out[name] = identity:Lerp(cf, u)
 		end
 	end
 	return out
