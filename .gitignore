@@ -1,0 +1,18 @@
+# Wally
+Packages/
+DevPackages/
+ServerPackages/
+wally.lock
+
+# Rojo builds and Studio files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+!examples/**/*.rbxm
+sourcemap.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/

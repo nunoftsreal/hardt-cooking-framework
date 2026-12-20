@@ -1,0 +1,21 @@
+{
+  "name": "HardtCooking-BasicKitchen",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "HardtCooking": { "$path": "src" },
+      "BasicKitchen": {
+        "$className": "Folder",
+        "Shared": { "$path": "examples/BasicKitchen/Shared.luau" }
+      }
+    },
+    "ServerScriptService": {
+      "BasicKitchenServer": { "$path": "examples/BasicKitchen/Server.server.luau" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "BasicKitchenClient": { "$path": "examples/BasicKitchen/Client.client.luau" }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ok-nick/setup-aftman@v0.4.2
+      - name: Lint (selene)
+        run: selene src tests examples test-runner
+      - name: Format check (StyLua)
+        run: stylua --check src tests examples test-runner
+      - name: Build package (Rojo)
+        run: rojo build default.project.json -o HardtCooking.rbxm

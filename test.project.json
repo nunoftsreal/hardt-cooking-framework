@@ -1,0 +1,14 @@
+{
+  "name": "HardtCooking-Tests",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "HardtCooking": { "$path": "src" },
+      "HardtCookingTests": { "$path": "tests" },
+      "DevPackages": { "$path": "DevPackages" }
+    },
+    "ServerScriptService": {
+      "RunTests": { "$path": "test-runner/run.server.luau" }
+    }
+  }
+}
